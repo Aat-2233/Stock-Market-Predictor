@@ -1,0 +1,14 @@
+flask
+flask-jwt-extended
+flask-bcrypt
+flask-cors
+flask-mail
+python-dotenv
+numpy
+pandas
+scikit-learn
+xgboost
+yfinance
+plotly
+gunicorn
+requests
